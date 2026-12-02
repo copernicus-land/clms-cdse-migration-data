@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-02T10:14:28.829283+00:00",
+ "generated_at": "2026-12-02T10:53:28.632245+00:00",
  "source": "OpenClawShare/CDSE/Migration_Status/on_cdse_soon.ods",
  "count": 8,
  "items": [
   {
-   "group": "CLCplus LULUCF Instance",
+   "group": "",
    "component": "Pan-European",
    "product": "CLCplus LULUCF 2024 (Beta)",
    "expected": "2027-Q1",
@@ -12,7 +12,7 @@
    "note": "Updated latest year"
   },
   {
-   "group": "CORINE Land Cover",
+   "group": "",
    "component": "Pan-European",
    "product": "CORINE Land Cover",
    "expected": "2027-Q1",
@@ -20,7 +20,7 @@
    "note": ""
   },
   {
-   "group": "EGMS",
+   "group": "",
    "component": "Pan-European",
    "product": "European Ground Motion Service (EGMS)",
    "expected": "2027-Q1",
@@ -28,7 +28,7 @@
    "note": ""
   },
   {
-   "group": "HR Imperviousness",
+   "group": "",
    "component": "Pan-European",
    "product": "Non-Vegetated Land Cover Characteristics (NVLCC)",
    "expected": "2027-Q1",
@@ -36,15 +36,7 @@
    "note": ""
   },
   {
-   "group": "N2K / Protected Areas",
-   "component": "Priority Area",
-   "product": "Protected Areas - historic reference years",
-   "expected": "2027-Q1",
-   "status": "ongoing",
-   "note": "2021 is already on CDSE; older reference years planned"
-  },
-  {
-   "group": "Small Woody Features",
+   "group": "",
    "component": "Pan-European",
    "product": "Small Landscape Features (SLF)",
    "expected": "2027-Q1",
@@ -52,20 +44,28 @@
    "note": ""
   },
   {
-   "group": "Urban Atlas",
-   "component": "Priority Area",
-   "product": "Urban Atlas - historic reference years",
-   "expected": "2027-Q1",
-   "status": "ongoing",
-   "note": "2018 and 2021 are already on the CDSE, older products planned"
-  },
-  {
-   "group": "Vegetation",
+   "group": "",
    "component": "Pan-European",
    "product": "Very High Resolution Vegetation Phenology and Productivity (VPP)",
    "expected": "2027-Q1",
    "status": "ongoing",
    "note": "Remaining VPP datasets; part of the suite is already live"
+  },
+  {
+   "group": "",
+   "component": "Priority Area",
+   "product": "Protected Areas - historic reference years",
+   "expected": "2027-Q1",
+   "status": "ongoing",
+   "note": "2021 is already on CDSE; older reference years planned"
+  },
+  {
+   "group": "",
+   "component": "Priority Area",
+   "product": "Urban Atlas - historic reference years",
+   "expected": "2027-Q1",
+   "status": "ongoing",
+   "note": "2018 and 2021 are already on the CDSE, older products planned"
   }
  ]
 }
