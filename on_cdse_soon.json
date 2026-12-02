@@ -1,10 +1,9 @@
 {
- "generated_at": "2026-12-02T10:53:28.632245+00:00",
+ "generated_at": "2026-12-02T10:53:36.689107+00:00",
  "source": "OpenClawShare/CDSE/Migration_Status/on_cdse_soon.ods",
  "count": 8,
  "items": [
   {
-   "group": "",
    "component": "Pan-European",
    "product": "CLCplus LULUCF 2024 (Beta)",
    "expected": "2027-Q1",
@@ -12,7 +11,6 @@
    "note": "Updated latest year"
   },
   {
-   "group": "",
    "component": "Pan-European",
    "product": "CORINE Land Cover",
    "expected": "2027-Q1",
@@ -20,7 +18,6 @@
    "note": ""
   },
   {
-   "group": "",
    "component": "Pan-European",
    "product": "European Ground Motion Service (EGMS)",
    "expected": "2027-Q1",
@@ -28,7 +25,6 @@
    "note": ""
   },
   {
-   "group": "",
    "component": "Pan-European",
    "product": "Non-Vegetated Land Cover Characteristics (NVLCC)",
    "expected": "2027-Q1",
@@ -36,7 +32,6 @@
    "note": ""
   },
   {
-   "group": "",
    "component": "Pan-European",
    "product": "Small Landscape Features (SLF)",
    "expected": "2027-Q1",
@@ -44,7 +39,6 @@
    "note": ""
   },
   {
-   "group": "",
    "component": "Pan-European",
    "product": "Very High Resolution Vegetation Phenology and Productivity (VPP)",
    "expected": "2027-Q1",
@@ -52,7 +46,6 @@
    "note": "Remaining VPP datasets; part of the suite is already live"
   },
   {
-   "group": "",
    "component": "Priority Area",
    "product": "Protected Areas - historic reference years",
    "expected": "2027-Q1",
@@ -60,7 +53,6 @@
    "note": "2021 is already on CDSE; older reference years planned"
   },
   {
-   "group": "",
    "component": "Priority Area",
    "product": "Urban Atlas - historic reference years",
    "expected": "2027-Q1",
