@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-02T10:53:50.295380+00:00",
+ "generated_at": "2026-12-03T05:30:10.134014+00:00",
  "source": "OpenClawShare/CDSE/Migration_Status/on_cdse_soon.ods",
  "count": 8,
  "items": [
   {
    "component": "Pan-European",
-   "product": "Very High Resolution Vegetation Phenology and Productivity (VPP)",
-   "expected": "2027-Q1",
+   "product": "High Resolution Vegetation Phenology and Productivity (VPP)",
+   "expected": "2026-Q4",
    "status": "ongoing",
-   "note": "Remaining VPP datasets; part of the suite is already live"
+   "note": "See status details in ‘CLMS Product on CDSE’"
   },
   {
    "component": "Pan-European",
@@ -36,21 +36,21 @@
    "product": "Urban Atlas - historic reference years",
    "expected": "2027-Q1",
    "status": "ongoing",
-   "note": "2018 and 2021 are already on the CDSE, older products planned"
+   "note": "2018 and 2021 fully onboarded"
   },
   {
    "component": "Priority Area",
    "product": "Protected Areas - historic reference years",
    "expected": "2027-Q1",
    "status": "ongoing",
-   "note": "2021 is already on CDSE; older reference years planned"
+   "note": "2021 fully onboarded"
   },
   {
    "component": "Pan-European",
    "product": "CLCplus LULUCF 2024 (Beta)",
    "expected": "2027-Q1",
    "status": "planned",
-   "note": "Updated latest year"
+   "note": "standard product update"
   },
   {
    "component": "Pan-European",
